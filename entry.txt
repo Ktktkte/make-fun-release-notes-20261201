@@ -1,0 +1,1 @@
+v1.3.7 - Replied-all 'thanks!' to 214 people; the apology reply-all reached 216. [BUG-1188]
